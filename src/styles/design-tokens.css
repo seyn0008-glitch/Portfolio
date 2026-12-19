@@ -1,0 +1,46 @@
+:root {
+  /* Exact solid colors observed in the finished HiFi frames. */
+  --color-page: #faf6f1;
+  --color-ink: #3e3f31;
+  --color-home-ink: #000000;
+  --color-home-accent: #253112;
+  --color-sage: #959383;
+  --color-project-surface: #fff9f5;
+  --color-image-well: #efe7df;
+  --color-form-panel: #e8e5e0;
+  --color-field: #ffffff;
+  --color-field-label: #1e1e1e;
+  --color-placeholder: #b3b3b3;
+  --color-button-light: #faf6f1;
+  --color-button-text: #f5f5f5;
+  --color-on-dark: #ffffff;
+
+  /* Font faces are supplied by next/font in the root layout. */
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-ui: var(--font-inter), Arial, sans-serif;
+  --font-home: var(--font-roboto-serif), Georgia, serif;
+
+  /* Canvas dimensions and gutters measured from the HiFi frames. */
+  --content-max-width: 1272px;
+  --page-gutter: 84px;
+  --content-width-tablet: 704px;
+  --page-gutter-tablet: 32px;
+  --content-width-mobile: 350px;
+  --page-gutter-mobile: 20px;
+
+  /* Reused measured text styles. Page-specific overrides stay with the page. */
+  --type-card-title: 36px;
+  --line-card-title: 39px;
+  --type-case-title-desktop: 90px;
+  --line-case-title-desktop: 91px;
+  --type-case-title-tablet: 61px;
+  --line-case-title-tablet: 65px;
+  --type-case-title-mobile: 52px;
+  --line-case-title-mobile: 55px;
+  --type-case-section-desktop: 55px;
+  --line-case-section-desktop: 56px;
+  --type-case-section-tablet: 43px;
+  --line-case-section-tablet: 46px;
+  --type-case-section-mobile: 36px;
+  --line-case-section-mobile: 39px;
+}

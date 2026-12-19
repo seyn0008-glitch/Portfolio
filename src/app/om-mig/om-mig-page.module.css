@@ -1,0 +1,483 @@
+.page {
+  position: relative;
+  min-height: 1024px;
+  overflow: hidden;
+  border: 1px solid var(--color-home-accent);
+  background: var(--color-page);
+  color: #000;
+}
+
+.page > :global(.site-navigation) {
+  position: relative;
+  top: -1px;
+}
+
+.page :global(.site-navigation__inner) {
+  width: min(calc(100vw - 168px), 1272px);
+}
+
+.canvas {
+  position: absolute;
+  inset: -1px;
+  min-height: inherit;
+  pointer-events: none;
+}
+
+.intro,
+.profile,
+.education,
+.skills,
+.contactCard {
+  position: absolute;
+}
+
+.intro {
+  top: 105px;
+  left: 50%;
+  width: min(calc(100% - 168px), 1272px);
+  height: 205px;
+  transform: translateX(-50%);
+  color: var(--color-ink);
+  text-align: center;
+}
+
+.accent {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 32px;
+  height: 2px;
+  transform: translateX(-50%);
+  background: var(--color-sage);
+}
+
+.title {
+  position: absolute;
+  top: 18px;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: 42.5px;
+  font-weight: 600;
+  line-height: 45px;
+}
+
+.subtitle {
+  position: absolute;
+  top: 88px;
+  left: 50%;
+  width: 654px;
+  margin: 0;
+  transform: translateX(-50%);
+  font-family: var(--font-ui);
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 27px;
+}
+
+.profile {
+  top: 347px;
+  left: 50%;
+  width: min(calc(100% - 168px), 1272px);
+  height: 299px;
+  transform: translateX(-50%);
+}
+
+.approach {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 754px;
+  font-family: var(--font-ui);
+  font-size: 24px;
+  line-height: 27px;
+}
+
+.approach h2,
+.approach p,
+.education h2,
+.education ul,
+.skills h2,
+.contactCard h2,
+.contactCard p {
+  margin: 0;
+}
+
+.approach h2,
+.education h2,
+.skills h2 {
+  font-weight: 700;
+}
+
+.approach p {
+  margin-top: 8px;
+  font-weight: 400;
+}
+
+.workspace {
+  position: absolute;
+  top: -67px;
+  right: 0;
+  width: 439px;
+  height: 294px;
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #b3aea8;
+}
+
+.workspace img {
+  object-fit: cover;
+  object-position: center 34%;
+}
+
+.divider {
+  position: absolute;
+  top: 646px;
+  left: 50%;
+  width: min(calc(100% - 168px), 1272px);
+  height: 1px;
+  transform: translateX(-50%);
+  background: url("/images/om-mig-accent.svg") center / 100% 1px no-repeat;
+}
+
+.education {
+  top: 672px;
+  left: max(84px, calc((100% - 1272px) / 2));
+  width: 488px;
+  font-family: var(--font-ui);
+  font-size: 24px;
+  line-height: 27px;
+  white-space: nowrap;
+}
+
+.education ul {
+  margin-top: 15px;
+  padding-left: 36px;
+}
+
+.skills {
+  top: 806px;
+  left: max(84px, calc((100% - 1272px) / 2));
+  width: 850px;
+  font-family: var(--font-ui);
+  font-size: 24px;
+  line-height: 27px;
+}
+
+.skillList {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 18px;
+  row-gap: 12px;
+  margin: 32px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.skillList li {
+  display: flex;
+  height: 69px;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+  border: 1px solid #000;
+  border-radius: 10px;
+  background: var(--color-page);
+  font-size: 24px;
+  line-height: 27px;
+  white-space: normal;
+}
+
+.skillList li span {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+.skillList li:nth-child(1),
+.skillList li:nth-child(2) { width: 108px; }
+.skillList li:nth-child(3) { width: 126px; }
+.skillList li:nth-child(4) { width: 148px; }
+.skillList li:nth-child(5) { width: 125px; }
+.skillList li:nth-child(6) { width: 133px; }
+
+.contactCard {
+  top: 694px;
+  right: max(84px, calc((100% - 1272px) / 2));
+  width: 404px;
+  height: 290px;
+  padding: 34px 12px 24px;
+  border-radius: 30px;
+  background: var(--color-ink);
+  color: #fff;
+  font-family: var(--font-ui);
+  pointer-events: auto;
+}
+
+.contactCard h2 {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 27px;
+}
+
+.contactCard p {
+  margin-top: 27px;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 27px;
+}
+
+.contactCard a {
+  display: inline-block;
+  margin-top: 27px;
+  color: inherit;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 27px;
+  text-decoration: none;
+}
+
+.canvas > * { pointer-events: none; }
+.contactCard a { pointer-events: auto; }
+
+@media (min-width: 601px) and (max-width: 1023px) {
+  .page { min-height: 1168px; }
+
+  .page :global(.site-navigation__inner) {
+    width: calc(100vw - 64px);
+  }
+
+  .intro {
+    top: 111px;
+    width: calc(100% - 64px);
+    height: 132px;
+  }
+
+  .title {
+    top: 18px;
+    font-size: 40px;
+    line-height: 45px;
+  }
+
+  .subtitle {
+    top: 79px;
+    width: 550px;
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .profile {
+    top: 308px;
+    width: calc(100% - 64px);
+    height: 269px;
+  }
+
+  .approach {
+    top: 0;
+    width: 342px;
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .approach p { margin-top: 0; }
+
+  .workspace {
+    top: -28px;
+    right: 0;
+    width: 342px;
+    height: 229px;
+    border-width: 1px;
+  }
+
+  .divider {
+    top: 576px;
+    width: calc(100% - 64px);
+  }
+
+  .education {
+    top: 605px;
+    left: 32px;
+    width: calc(100% - 64px);
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .education ul {
+    margin-top: 0;
+    padding-left: 36px;
+  }
+
+  .skills {
+    top: 736px;
+    left: 32px;
+    width: calc(100% - 64px);
+    font-size: 18px;
+    line-height: 26px;
+  }
+
+  .skillList {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    margin-top: 11px;
+  }
+
+  .skillList li,
+  .skillList li:nth-child(n) {
+    width: 100%;
+    min-width: 0;
+    height: 48px;
+    font-size: 16px;
+    line-height: 22px;
+  }
+
+  .contactCard {
+    top: 921px;
+    right: auto;
+    left: 32px;
+    width: calc(100% - 64px);
+    height: 197px;
+    padding: 28px;
+    border-radius: 30px;
+  }
+
+  .contactCard h2 {
+    font-size: 32px;
+    line-height: 27px;
+  }
+
+  .contactCard p {
+    margin-top: 27px;
+    font-size: 18px;
+    line-height: 27px;
+  }
+
+  .contactCard a {
+    margin-top: 27px;
+    font-size: 18px;
+    line-height: 27px;
+  }
+}
+
+@media (max-width: 600px) {
+  .page { min-height: 1277px; }
+
+  .page :global(.site-navigation__inner) {
+    width: calc(100vw - 40px);
+  }
+
+  .intro {
+    top: 128px;
+    width: calc(100% - 40px);
+    height: 116px;
+  }
+
+  .title {
+    top: 18px;
+    font-size: 34px;
+    line-height: 39px;
+  }
+
+  .subtitle {
+    top: 70px;
+    width: 100%;
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .profile {
+    top: 274px;
+    left: 20px;
+    width: calc(100% - 40px);
+    height: 386px;
+    transform: none;
+  }
+
+  .approach {
+    top: 0;
+    width: 100%;
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .approach p { margin-top: 0; }
+
+  .workspace {
+    top: 93px;
+    left: 0;
+    width: 100%;
+    height: 234px;
+    border-width: 1px;
+  }
+
+  .divider {
+    top: 660px;
+    width: calc(100% - 40px);
+  }
+
+  .education {
+    top: 685px;
+    left: 20px;
+    width: calc(100% - 40px);
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .education ul {
+    margin-top: 0;
+    padding-left: 32px;
+  }
+
+  .skills {
+    top: 801px;
+    left: 20px;
+    width: calc(100% - 40px);
+    font-size: 16px;
+    line-height: 23px;
+  }
+
+  .skillList {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .skillList li,
+  .skillList li:nth-child(n) {
+    width: 100%;
+    min-width: 0;
+    height: 45px;
+    font-size: 15px;
+    line-height: 22px;
+  }
+
+  .contactCard {
+    top: 1027px;
+    right: auto;
+    left: 20px;
+    width: calc(100% - 40px);
+    height: 212px;
+    padding: 20px;
+    border-radius: 30px;
+  }
+
+  .contactCard h2 {
+    font-size: 27px;
+    line-height: 24px;
+  }
+
+  .contactCard p {
+    margin-top: 24px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .contactCard a {
+    margin-top: 24px;
+    font-size: 16px;
+    line-height: 24px;
+  }
+}
